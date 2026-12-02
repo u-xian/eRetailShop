@@ -1,0 +1,22 @@
+[
+  {
+    "profilename": "Store manager",
+    "description": "Manage delete products, clients, profiles and users."
+  },
+  {
+    "profilename": "Inventory manager",
+    "description": "Manage inventory levels, track stock, and update product information."
+  },
+  {
+    "profilename": "Cashier",
+    "description": "Process sales and handle customer transactions."
+  },
+  {
+    "profilename": "Purchasing officer",
+    "description": "Responsible for procuring goods and services, negotiating with suppliers, and managing purchase orders."
+  },
+  {
+    "profilename": "Branch manager",
+    "description": "Oversee daily operations and manage staff at a specific branch location."
+  }
+]
