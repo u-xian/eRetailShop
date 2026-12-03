@@ -98,7 +98,7 @@ export default function PosTable({ userData }) {
     const payData = {
       amount: subtotal(),
       currency: "EUR",
-      externalId: "1265656565",
+      externalId: `POS-${Math.floor(Math.random() * 1000000)}`,
       phone: data.phone,
       payerMessage: "online payment",
       payeeNote: "paid",
@@ -225,7 +225,7 @@ export default function PosTable({ userData }) {
                         data-type="minus"
                         onClick={() =>
                           dispatch(
-                            itemUpdated({ itemID: c.id, itemtype: "minus" })
+                            itemUpdated({ itemID: c.id, itemtype: "minus" }),
                           )
                         }
                       >
@@ -239,7 +239,7 @@ export default function PosTable({ userData }) {
                         data-type="plus"
                         onClick={() =>
                           dispatch(
-                            itemUpdated({ itemID: c.id, itemtype: "plus" })
+                            itemUpdated({ itemID: c.id, itemtype: "plus" }),
                           )
                         }
                       >
@@ -335,9 +335,9 @@ export default function PosTable({ userData }) {
                   <div>
                     <strong>eRetailShop</strong>
                   </div>
-                  <div>Kigali, Rwanda</div>
-                  <div>Email: info@eretailshop.com</div>
-                  <div>Phone: +78 444 666 3333</div>
+                  <div>address Location</div>
+                  <div>Email: info@example.com</div>
+                  <div>Phone: company phone number</div>
                 </div>
 
                 <div className="col-sm-6">
